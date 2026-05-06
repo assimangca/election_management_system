@@ -314,7 +314,8 @@ class _VoterTopBar extends StatelessWidget {
 
   String get _subtitle {
     switch (currentPage) {
-      case 'dashboard':    return 'Welcome to your voter portal';
+      case 'dashboard':
+        return 'Welcome to your voter portal v2.0';
       case 'registration': return 'Complete your voter registration';
       case 'qr':           return 'Your unique voter QR code';
       case 'profile':      return 'Manage your account details';
